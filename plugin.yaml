@@ -1,0 +1,5 @@
+name: protonpass
+version: "1.0.0"
+description: "Proton Pass (pass-cli) secret source — map env vars to pass://vault/item/field at Hermes startup. Not a browser autofill."
+author: Schildkrote
+homepage: https://github.com/Schildkrote/hermes-protonpass
